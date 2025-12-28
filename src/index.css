@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+input, textarea {
+  background-color: #fcfcfc;
+  color: #03363d;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #080909;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: #acaeaf;
+}
+
+button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  box-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.97);
+}
